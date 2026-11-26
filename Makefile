@@ -58,7 +58,7 @@ OBJECTS		:=	$(SOURCES:.c=.o)
 
 
 INCLUDES	:=	-I./libft/includes -I./includes -I./minilibx-linux
-LDFLAGS		:= -L./libft/ -lft -lm -lXext -lX11 -L./minilibx-linux -lmlx_Linux
+LDFLAGS		:= -L./libft/ -lft -lm -L./minilibx-linux -lmlx_Linux -lXext -lX11
 
 all: libs $(NAME)
 

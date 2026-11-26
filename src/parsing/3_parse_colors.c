@@ -34,13 +34,13 @@ static int	valid_rgb_chars(char *line)
 			continue ;
 		}
 		if (!ft_isdigit(line[i]) && line[i] != ',')
-			return (printf("%s%s", ERROR, BAD_RGB_CHAR, STDERR_FILENO), ERR);
+			return (printf("%s%s", ERROR, BAD_RGB_CHAR), ERR);
 		if (i == 0 && line[i] == ',')
 			return (printf("%s%s", ERROR,
-					CANT_START_WITH_COMMA, STDERR_FILENO), ERR);
+					CANT_START_WITH_COMMA), ERR);
 		if (line[i] == ',' && line[i + 1] == ',')
 			return (printf("%s%s", ERROR,
-					CONSECUTIVE_COMMAS, STDERR_FILENO), ERR);
+					CONSECUTIVE_COMMAS), ERR);
 		i++;
 	}
 	if (i > 0 && line[i - 1] == ',')
